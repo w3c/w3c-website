@@ -42,3 +42,17 @@ We use [Craft CMS](https://craftcms.com/) to manage content for the main W3C web
 * [Submit an issue about the CMS](https://github.com/w3c/w3c-website/issues/new?assignees=&labels=cms&template=cms.md&title=)
 
 GitHub repo: [w3c/w3c-website-craft](https://github.com/w3c/w3c-website-craft/) (this repo is currently private)
+
+## CMS user documentation
+
+### Heading IDs for the Table of Contents component
+
+The Table of Contents (ToC) component generates its links from the headings on a page. Each link targets the heading's `id` attribute. By default the `id` is derived from the heading text, so changing the text also changes the link target.
+
+To keep the ToC links unchanged when the text of a heading changes, add an explicit `id` to the heading element. For example:
+
+```html
+<h2 id="custom-id">Heading text</h2>
+```
+
+The ToC link will continue to point to `#custom-id` even if "Heading text" is updated later.
